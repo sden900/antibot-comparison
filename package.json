@@ -1,0 +1,27 @@
+{
+    "name": "antibot-comparison",
+    "version": "1.0.0",
+    "description": "Compare anti-bot techniques: vanilla puppeteer, stealth plugin, rebrowser-puppeteer",
+    "main": "compare.js",
+    "scripts": {
+        "start": "node compare.js",
+        "compare": "node compare.js",
+        "vanilla": "node runners/vanilla.js",
+        "stealth": "node runners/stealth.js",
+        "rebrowser": "node runners/rebrowser.js",
+        "playwright": "node runners/playwright.js",
+        "patchright": "node runners/patchright.js",
+        "camoufox": "node runners/camoufox.js"
+    },
+    "dependencies": {
+        "camoufox-js": "^0.9.1",
+        "patchright": "^1.57.0",
+        "playwright": "^1.58.2",
+        "puppeteer": "^24.0.0",
+        "puppeteer-extra": "^3.3.6",
+        "puppeteer-extra-plugin-stealth": "^2.11.2",
+        "rebrowser-puppeteer": "^24.8.1",
+        "user-agents": "^1.1.669",
+        "xvfb": "^0.4.0"
+    }
+}
